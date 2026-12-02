@@ -502,6 +502,13 @@ rheinland-pfalz:
     lat: 49.9691
     lng: 7.8922
     url: "/rheinland-pfalz/bingen/"
+  - zh_name: "伊達-奧伯斯坦(Idar-Oberstein)"
+    en_name: "Idar-Oberstein"
+    jp_name: "イダー＝オーバーシュタイン (Idar-Oberstein)"
+    lat: 49.7144
+    lng: 7.3078
+    url: "/rheinland-pfalz/idar-oberstein/"
+
 
 saarland:
   - zh_name: "薩爾布魯根 (Saarbrücken)"
