@@ -63,6 +63,7 @@ permalink: /rheinland-pfalz/idar-oberstein/
 此外，面對傳統寶石與金屬加工業的轉型，城市一方面發展寶石觀光，另一方面積極引進高科技產業，其中生技巨頭BioNTech在當地的深耕與設廠（儘管該據點未來規劃關閉）為這座寶石古城寫下了重要一頁。
 
 ## 斯坦考倫山寶石礦坑（Edelsteinminen Steinkaulenberg）
+![Steinkaulenberg]({{ site.baseurl }}/_image/Idar-Oberstein/Steinkaulenberg.jpg)
 
 早在2.5億年前的二疊紀時期，伊達-奧伯斯坦所處的薩爾-納赫地區（Saar-Nahe-Gebiet）強烈的火山活動形成了厚達800米的熔岩層，並在冷卻過程中，於殘留氣泡內結晶出瑪瑙與水晶等多種寶石。這些寶石早在羅馬時代就已被發現，而伊達-奧伯斯坦最早的開採紀錄則見於1454年。早期的採礦主要集中於地表，直至14世紀才逐步轉入地下坑道開採。
 
@@ -75,12 +76,14 @@ permalink: /rheinland-pfalz/idar-oberstein/
 參觀完礦坑後，不妨順道走訪附近的「歷史寶石研磨廠（Historische Weiherschleife）」。這是伊達溪畔最後一座由水車驅動的砂岩研磨廠，一條龍呈現了寶石從採掘到研磨加工的完整工業鏈。
 
 ## 寶石交易所（Diamant- und Edelsteinbörse Idar-Oberstein）
+![Edelsteinbörse]({{ site.baseurl }}/_image/Idar-Oberstein/Edelsteinbörse.jpg)
 
 在1973年的經濟繁榮時期，一座摩天大樓（Börsenhochhaus）在伊達-奧伯斯坦這座僅有約三萬人口的小鎮建立了起來。隔年，全球首座同時涵蓋鑽石與寶石的聯合交易所Diamant- und Edelsteinbörse Idar-Oberstein e.V.（DEIO）在此成立，並於1975年加入世界鑽石交易所聯盟（WFDB）。DEIO不僅提供國際交易平台與調解仲裁糾紛，亦代表產業權益與推動審查。相較於全球多數鑽石交易所，DEIO特別聚焦於彩色寶石，因為當地高達90%的企業深耕此領域。
 
 在全盛時期，大樓內設有許多在地寶石企業的辦公室，以及提供來自全球商務人士住宿的飯店。然而自1980年代起，受國際競爭加劇與觀光業減退影響，交易所在2011年搬遷至工商業會（IHK）大樓內僅有三層樓的辦公空間營運，繼續作為歐洲寶石產業的重要樞紐。
 
 ## 岩石教堂（Felsenkirche）
+![Edelsteinbörse]({{ site.baseurl }}/_image/Idar-Oberstein/Felsenkirche.jpg)
 
 在歐洲，教堂幾乎存在於每一個城鎮裡。但是一座位於天然火山岩裡的教堂，實屬稀有，而伊達-奧伯斯坦的岩石教堂就是一例，也是德國唯一蓋在巨石中的教堂。
 
@@ -93,6 +96,7 @@ permalink: /rheinland-pfalz/idar-oberstein/
 雖然根據歷史考證，岩石教堂所在的岩洞為自然形成而非手鑿，而文獻上也找不到Bertha這個人，但傳說的真實歷史核心是1328至1329年間舊貴族的爭執。當時的Bosselstein家族（又稱von Stein）與von Daun家族通婚，而後者逐漸掌權並積累財富，導致兩家族逐漸在財產繼承方面產生分歧。最後，Eberhard Bossel von Stein在床榻上殺害了堂弟Wirich von Daun（並非被推下山崖）。事件發生後，被害人的半親兄弟，當時為條頓騎士團成員並在普魯士與利沃尼亞服役的Cuno von Daun-Oberstein受命返回繼承領地，成為Daun-Oberstein家族的始祖。
 
 ## 博瑟爾斯坦城堡遺址（Burgruine Bosselstein）
+![Bosselstein]({{ site.baseurl }}/_image/Idar-Oberstein/Bosselstein.jpg)
 
 博瑟爾斯坦城堡遺址也被稱為舊城堡或是斯坦城堡（Burg Stein ），是伊達-奧伯斯坦最古老的城堡。其主體於12世紀由斯坦領主（Herren von Stein）興建，並於1197年首次記載於文獻中。當時，有Eberhard與 Werner von Stein兩兄弟將城堡獻給特里爾大主教作為封地，以獲得支持。
 
@@ -103,6 +107,7 @@ permalink: /rheinland-pfalz/idar-oberstein/
 城堡隨後幾經特里爾選侯國、法國政府、比肯菲爾德公國及普魯士的轉手，最終於1945年歸萊茵蘭-普法爾茨邦所有，並於1990年完成了針對危險牆體的加固工程。雖然城堡現已大多坍塌，但其圓形主塔以及環墻還是清晰可見。更重要的是，在這裡有絕佳的風景，可以俯瞰山腳下的小鎮。
 
 ## 奧伯斯坦城堡（Schloss Oberstein）
+![Schloss Oberstein]({{ site.baseurl }}/_image/Idar-Oberstein/Schloss Oberstein.jpg)
 
 奧伯斯坦城堡建造於1320年，並於1330年首次見於文獻記載。此處早期曾是道恩-奧伯斯坦領主的官邸，直到1624年改為行政中心。在重盟戰爭（Reunionskriege）期間，城堡曾遭法國路易十四的軍隊佔領，直至1697年簽署賴斯韋克條約（Frieden von Rijswijk）才告終。
 
