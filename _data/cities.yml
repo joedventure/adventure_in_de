@@ -591,3 +591,10 @@ thueringen:
     lat: 50.9975
     lng: 12.4436
     url: "/thueringen/altenburg/"
+  - zh_name: "米爾豪森 (Mühlhausen)"
+    en_name: "Mühlhausen"
+    jp_name: "ミュールハウゼン (Mühlhausen)"
+    lat: 51.2094
+    lng: 10.4589
+    url: "/germany/muehlhausen/"
+    
