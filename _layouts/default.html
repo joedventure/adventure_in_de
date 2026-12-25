@@ -389,15 +389,18 @@
         ];
 
         // 搜尋功能 (大小寫與變音符號不敏感)
-       const normalizeText = (str) => {
-		   if (!str) return '';
-		   return str
-			   .toLowerCase()
-			   .normalize("NFD")
-			   .replace(/[\u0300-\u036f]/g, "")
-			   .replace(/ß/g, "ss")
-			   .trim();
-	   };
+		const normalizeText = (str) => {
+			if (!str) return '';
+			return str
+				.toLowerCase()
+				.replace(/ß/g, "ss")
+				.normalize("NFD")
+				.replace(/[\u0300-\u036f]/g, "")
+				.replace(/ae/g, "a")
+				.replace(/oe/g, "o")
+				.replace(/ue/g, "u")
+				.trim();
+		};
 		
         const searchInput = document.getElementById('citySearch');
         const resultsDiv = document.getElementById('searchResults');
