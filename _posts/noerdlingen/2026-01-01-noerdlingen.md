@@ -42,7 +42,7 @@ permalink: /bayern/noerdlingen/
 五座城門中，有四座分別以城外聚落命名（Baldingen、Löpsingen、Deiningen、Reimlingen），唯有Berger Tor是以山丘Friedhofsberg命名。其中最有代表性的是戴寧根門（Deininger Tor）：它現今的樣貌來自於1516至1517年間的重建，並在1634年諾德林根圍城戰期間遭受重創。當時敵軍一路殺入塔樓內部，守軍在無計可施之下只好放火焚燒塔樓，藉此擊退敵軍。
 
 ## 諾德林根里斯撞擊坑（Nördlinger Ries）
-![Nördlinger Ries]({{ site.baseurl }}/_image/Nördlingen/NOE_Nördlinger Ries.jpg)
+![Nördlinger Ries]({{ site.baseurl }}/_image/Nördlingen/NOE_Noerdlinger Ries.jpg)
 
 從高空或地圖上俯瞰德國南部，諾德林根所在的里斯盆地其實是一個格外顯眼的平坦地區。它直徑約25公里、少有森林覆蓋，四周邊緣卻高出盆地可達150公尺，是全歐洲保存最完好的天體撞擊遺跡。該區域於2006年獲認可為德國國家地質公園，並在2022年正式成為聯合國教科文組織世界地質公園。
 
