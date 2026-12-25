@@ -388,20 +388,30 @@
             {% endfor %}
         ];
 
-        // 搜尋功能 (大小寫不敏感)
+        // 搜尋功能 (大小寫與變音符號不敏感)
+       const normalizeText = (str) => {
+		   if (!str) return '';
+		   return str
+			   .toLowerCase()
+			   .normalize("NFD")
+			   .replace(/[\u0300-\u036f]/g, "")
+			   .replace(/ß/g, "ss")
+			   .trim();
+	   };
+		
         const searchInput = document.getElementById('citySearch');
         const resultsDiv = document.getElementById('searchResults');
 
         if (searchInput) {
             searchInput.addEventListener('input', function() {
-                const query = this.value.toLowerCase().trim();
+				const query = normalizeText(this.value);
                 resultsDiv.innerHTML = '';
                 if (query.length < 1) { resultsDiv.style.display = 'none'; return; }
 
-                const filtered = allCities.filter(c => 
-                    c.zh.toLowerCase().includes(query) || 
-                    c.en.toLowerCase().includes(query) || 
-                    c.jp.toLowerCase().includes(query)
+                const filtered = allCities.filter(c =>
+					normalizeText(c.zh).includes(query) || 
+					normalizeText(c.en).includes(query) || 
+					normalizeText(c.jp).includes(query)
                 );
 
                 if (filtered.length > 0) {
