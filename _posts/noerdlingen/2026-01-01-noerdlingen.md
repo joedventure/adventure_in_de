@@ -10,7 +10,7 @@ permalink: /bayern/noerdlingen/
 ---
 
 ## 諾德林根城市歷史 
-![Nördlingen]({{ site.baseurl }}/_image/Nördlingen/Nördlingen.jpg)
+![Nördlingen]({{ site.baseurl }}/_image/Nördlingen/Noerdlingen.jpg)
 
 諾德林根 與羅騰堡一樣，保存著完整的城牆，是少數仍能保有中世紀風貌的城鎮之一。
 
@@ -23,7 +23,7 @@ permalink: /bayern/noerdlingen/
 除此之外，城鎮的建築風格也令人印象深刻，尤其是那橘紅色的屋頂與接近圓形的城牆，想必看過進擊的巨人的朋友們會覺得似曾相似。
 
 ## 聖喬治教堂與丹尼爾塔樓 (St. Georgskirche & Kirchturm Daniel) 
-![St. Georgskirche]({{ site.baseurl }}/_image/Nördlingen/NÖ_St. Georgskirche.jpg)
+![St. Georgskirche]({{ site.baseurl }}/_image/Nördlingen/NOE_St. Georgskirche.jpg)
 
 造訪諾德林根，絕對不能錯過市中心那座氣勢非凡的聖喬治教堂。這座教堂於1427年10月17日拍板興建，而最醒目的地方在於於那座高約九十公尺的鐘樓，在當地人口中稱為丹尼爾（Daniel）。這個名字的典故出自《聖經·但以理書》中「王高抬但以理，派他管理全省」的經文，不過要到十九世紀之後才逐漸普及，在那之前大家都還稱它為Wendelstein。 
 
@@ -34,15 +34,15 @@ permalink: /bayern/noerdlingen/
 除了壯觀的景色，聖喬治教堂還堪稱是一座含鑽石的教堂。教堂與鐘樓是用罕見的蘇維岩（Suevit）所建造。因為諾德林根本身建立在里斯隕石坑上，當年小行星撞擊地表產生的高溫高壓，不僅造就了這種特殊的撞擊岩，也將岩石內的碳成分（石墨）轉化為微米級的鑽石。建造教堂時，當地工匠便就地取材，從八公里外的採石場將這些石材一車車運往市中心。雖然這些鑽石小到肉眼看不見，但據估計，整座教堂建築可能含有約五百公克的鑽石！塔室裡(售票處)也設有一座玻璃展櫃，展示十種不同的蘇維岩及其形成說明。 
 
 ## 城牆 (Stadtmauer) 
-![Stadtmauer]({{ site.baseurl }}/_image/Nördlingen/NÖ_Stadtmauer.jpg)
-![Deininger Tor]({{ site.baseurl }}/_image/Nördlingen/NÖ_Deininger Tor.jpg)
+![Stadtmauer]({{ site.baseurl }}/_image/Nördlingen/NOE_Stadtmauer.jpg)
+![Deininger Tor]({{ site.baseurl }}/_image/Nördlingen/NOE_Deininger Tor.jpg)
 
 諾德林根現存的城牆可追溯至1327年，當時在皇帝路德維希四世的命令下開始興建。為了籌措經費，城市另外開徵了飲料稅（umgeld），並強制市民參與挖掘工程。1803年諾德林根失去帝國自由城市的地位後，城門前的防禦土壘陸續被拆除，護城河也被抽乾。儘管如此，城牆本身仍屬於德國少數至今幾乎以原貌保存的城防建築之一。如今這座全長約2.7公里的城牆幾乎可完整通行，訪客可以從五座城門中的任何一座登上城牆展開環城漫步，沿途欣賞各具特色的塔樓與城門，感受中世紀防禦建築的氛圍。
 
 五座城門中，有四座分別以城外聚落命名（Baldingen、Löpsingen、Deiningen、Reimlingen），唯有Berger Tor是以山丘Friedhofsberg命名。其中最有代表性的是戴寧根門（Deininger Tor）：它現今的樣貌來自於1516至1517年間的重建，並在1634年諾德林根圍城戰期間遭受重創。當時敵軍一路殺入塔樓內部，守軍在無計可施之下只好放火焚燒塔樓，藉此擊退敵軍。
 
 ## 諾德林根里斯撞擊坑（Nördlinger Ries）
-![Nördlinger Ries]({{ site.baseurl }}/_image/Nördlingen/NÖ_Nördlinger Ries.jpg)
+![Nördlinger Ries]({{ site.baseurl }}/_image/Nördlingen/NOE_Nördlinger Ries.jpg)
 
 從高空或地圖上俯瞰德國南部，諾德林根所在的里斯盆地其實是一個格外顯眼的平坦地區。它直徑約25公里、少有森林覆蓋，四周邊緣卻高出盆地可達150公尺，是全歐洲保存最完好的天體撞擊遺跡。該區域於2006年獲認可為德國國家地質公園，並在2022年正式成為聯合國教科文組織世界地質公園。
 
